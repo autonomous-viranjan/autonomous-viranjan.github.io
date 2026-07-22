@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="page-shell">
+        <header>
+            <div class="page-head">
+                <div>
+                    <h1>Viranjan Bhattacharyya</h1>
+                    <p>AI Researcher: working at the intersection of AI/ML and Robotics for Physical AI applications</p>
+                </div>
+                <button id="themeButton" class="small-button">Light Theme</button>
+            </div>
+
+            <nav class="tabs" aria-label="Portfolio sections">
+                <button class="tab-button active" data-tab="about">About</button>
+                <button class="tab-button" data-tab="publications">Publications</button>
+                <button class="tab-button" data-tab="projects">Projects</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about" class="tab-panel active card">
+                <h2>About</h2>
+                <p>Hello and welcome to my website! I am a Physical AI researcher with a focus on vehicle automation. 
+                    I have a Master's degree in Mechanical and Aerospace Engineering, with interdisciplinary knowledge and experience blending machine learning, robotics and control systems.
+                    A core focus of my work is on developing AI systems that can operate in physical-world environments.
+                </p>
+                <!-- <ul>
+                    <li></li>
+                </ul> -->
+            </section>
+
+            <section id="publications" class="tab-panel card">
+                <h2>Publications</h2>
+                <!-- <article>
+                    <h3>Designing for Human-Centered Data</h3>
+                    <p>Journal of Interaction Design, 2025</p>
+                </article> -->
+                <p>Please visit my <a class="scholar-link" href="https://scholar.google.com/citations?user=akDhJ9oAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a> page for an updated list of publications.</p>
+            </section>
+
+            <section id="projects" class="tab-panel card">
+                <h2>Projects</h2>
+                <article>
+                    <h3>Multi-agent CAV planning for safety and energy efficiency</h3>
+                    <ul>
+                        This project was aimed at demonstrating the energy efficiency and safety benefits of connected and automated vehicles (CAVs) with on-track deployment on a real vehicle.  
+                    </ul>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <small>Portfolio created with HTML, CSS, and JavaScript.</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
