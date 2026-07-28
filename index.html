@@ -10,9 +10,12 @@
     <div class="page-shell">
         <header>
             <div class="page-head">
-                <div>
-                    <h1>Viranjan Bhattacharyya</h1>
-                    <p>AI Researcher: working at the intersection of AI/ML and Robotics for Physical AI applications</p>
+                <div class="page-head-intro">
+                    <img class="profile-avatar" src="assets/Viranjan-Bhattacharyya.JPG" alt="Profile image of Viranjan Bhattacharyya" loading="lazy">
+                    <div class="page-head-text">
+                        <h2>Viranjan Bhattacharyya</h2>
+                        <p>AI Researcher: working at the intersection of AI/ML and Robotics for Physical AI applications</p>
+                    </div>
                 </div>
                 <button id="themeButton" class="small-button">Light Theme</button>
             </div>
@@ -31,33 +34,90 @@
                     I have a Master's degree in Mechanical and Aerospace Engineering, with interdisciplinary knowledge and experience blending machine learning, robotics and control systems.
                     A core focus of my work is on developing AI systems that can operate in physical-world environments.
                 </p>
-                <!-- <ul>
-                    <li></li>
-                </ul> -->
+                    <div class="social-icons" aria-label="Social links">
+                        <a class="social-link" href="https://www.linkedin.com/in/viranjanb" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <img class="social-icon" src="assets/icons/linkedin.svg" alt="LinkedIn profile" loading="lazy">
+                        </a>
+
+                        <a class="social-link" href="https://github.com/autonomous-viranjan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <img class="social-icon" src="assets/icons/github-logo.png" alt="GitHub profile" loading="lazy">
+                        </a>
+
+                        <a class="social-link" href="https://scholar.google.com/citations?user=akDhJ9oAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+                            <img class="social-icon" src="assets/icons/g-scholar.png" alt="Google Scholar profile" loading="lazy">
+                        </a>
+                    </div>
             </section>
 
             <section id="publications" class="tab-panel card">
                 <h2>Publications</h2>
-                <!-- <article>
-                    <h3>Designing for Human-Centered Data</h3>
-                    <p>Journal of Interaction Design, 2025</p>
-                </article> -->
                 <p>Please visit my <a class="scholar-link" href="https://scholar.google.com/citations?user=akDhJ9oAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a> page for an updated list of publications.</p>
             </section>
 
             <section id="projects" class="tab-panel card">
                 <h2>Projects</h2>
-                <article>
-                    <h3>Multi-agent CAV planning for safety and energy efficiency</h3>
-                    <ul>
-                        This project was aimed at demonstrating the energy efficiency and safety benefits of connected and automated vehicles (CAVs) with on-track deployment on a real vehicle.  
-                    </ul>
+                <article class="project-item">
+                    <div class="project-card-grid">
+                        <div class="project-text">
+                            <h3>Multi-agent CAV planning for energy efficiency and safety: Vehicle-in-the-loop experiments</h3>
+                            <ul>
+                                <li>This project demonstrated the energy efficiency and safety benefits of connected and automated vehicles (CAVs) with on-track deployment on a real vehicle.</li>
+                                <li>Funded through Argonne National Laboratory</li>
+                            </ul>
+                        </div>
+                        <div class="project-media">
+                            <video class="project-gif" src="assets/gnep.webm" alt="Connected automated vehicle animation" loading="lazy" autoplay muted loop>
+                            </video>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-item">
+                    <div class="project-card-grid">
+                        <div class="project-text">
+                            <h3>Interactive motion planning for lane change</h3>
+                            <ul>
+                                <li>A learning-augmented MPC to learn the cost function of a neighboring vehicle to negotiate lane changes which was tested with human subjects in a driving simulator.</li>
+                                <li>Funded through VIPR-GS</li>
+                            </ul>
+                        </div>
+                        <div class="project-media">
+                            <img class="project-gif" src="assets/aimpc.gif" alt="Motion planning lane change animation" loading="lazy">
+                        </div>
+                    </div>
+                </article>
+                <article class="project-item">
+                    <div class="project-card-grid">
+                        <div class="project-text">
+                            <h3>Receding horizon RRT* for off-road UGV</h3>
+                            <ul>
+                                <li>Developed a receding horizon RRT* planner for off-road unmanned ground vehicles (UGVs) to navigate through rough terrain demonstrated in a custom Unreal Engine based simulator.</li>
+                                <li>Funded through VIPR-GS</li>
+                            </ul>
+                        </div>
+                        <div class="project-media">
+                            <img class="project-gif" src="assets/off-road-rrt.gif" alt="Off-road vehicle planning animation" loading="lazy" height="100">
+                        </div>
+                    </div>
+                </article>
+                <article class="project-item">
+                    <div class="project-card-grid">
+                        <div class="project-text">
+                            <h3>Lane change and speed guidance ADAS algorithm</h3>
+                            <ul>
+                                <li>A finite state machine ADAS algorithm for guiding a driver; integrated with IIT-ID SAUVVI simulator.</li>
+                                <li>Funded through IIT-WISER</li>
+                            </ul>
+                        </div>
+                        <div class="project-media">
+                            <img class="project-img" src="assets/lc-adas-pic.png" alt="ADAS lane change and speed guidance animation" loading="lazy" height="100">
+                        </div>
+                    </div>
                 </article>
             </section>
         </main>
 
         <footer>
-            <small>Portfolio created with HTML, CSS, and JavaScript.</small>
+            <small>(c) 2026 Viranjan Bhattacharyya</small>
         </footer>
     </div>
 
