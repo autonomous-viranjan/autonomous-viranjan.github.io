@@ -16,7 +16,12 @@ function activateTab(tabName) {
 function switchTheme() {
     document.body.classList.toggle('dark-theme');
     const isDark = document.body.classList.contains('dark-theme');
-    themeButton.textContent = isDark ? 'Light Theme' : 'Switch Theme';
+    themeButton.textContent = isDark ? 'Light Theme' : 'Dark Theme';
+}
+
+function updateThemeButton() {
+    const isDark = document.body.classList.contains('dark-theme');
+    themeButton.textContent = isDark ? 'Light Theme' : 'Dark Theme';
 }
 
 tabButtons.forEach(button => {
@@ -27,6 +32,7 @@ tabButtons.forEach(button => {
 
 if (themeButton) {
     themeButton.addEventListener('click', switchTheme);
+    updateThemeButton();
 }
 
 activateTab('about');
